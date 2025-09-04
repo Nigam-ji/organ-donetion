@@ -1,0 +1,195 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #a7a4a4;
+      color: #110101;
+    }
+
+    header {
+      background-color: #004d40;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffd600;
+    }
+
+    .hero {
+      background: url('https://www.rfhospital.org/media/3241/donation-organs-banner.png') no-repeat center center/cover;
+      color: rgb(46, 35, 35);
+      text-align: center;
+    
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero a {
+      background-color: #ffd600;
+      padding: 0.8rem 1.5rem;
+      color: #004d40;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #004d40;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    p {
+      line-height: 1.6;
+      text-align: center;
+    }
+
+#about,
+#info,
+#pledge {
+  background-color: #5f5c5c;
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+  margin-top: 3rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+#about{
+    background-image: url('https://www.shutterstock.com/image-vector/kidney-human-organ-inside-transparent-260nw-2339954221.jpg');
+    color: black;
+    font-weight: bolder;
+}
+#info{
+     background-image: url('https://media.istockphoto.com/id/836452962/photo/heart-transplant-and-organ-donation-concept-hand-is-giving-red-heart.jpg?s=612x612&w=0&k=20&c=TexE1ZQEUt6Sr2q2CxKUfnC8TJCRm3dlINlcBgsXUbc=');
+    color: black;
+    font-weight: bolder;
+}
+#pledge{
+   color: black;
+    font-weight: bolder;
+    
+}
+
+#about h2,
+#info h2,
+#pledge h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: floralwhite;
+}
+
+#about p,
+#info p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+#pledge form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+#pledge input,
+#pledge select,
+#pledge textarea {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#pledge textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+#pledge button {
+  background-color: #004d40;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#pledge button:hover {
+  background-color: #00695c;
+}
+
+
+    form {
+      margin-top: 2rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    input, select, textarea, button {
+      padding: 0.75rem;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 100%;
+    }
+
+    button {
+      background-color: #004d40;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #00695c;
+    }
+
+    footer {
+      background-color: #004d40;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
